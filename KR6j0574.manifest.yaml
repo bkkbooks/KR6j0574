@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0574_000.yaml, hash: 'sha256:56a782280a45b21768f62fda2b86fa445d90a6d45c034a3578c62a681c4ca0c5'}
-  - {seq: 1, filename: KR6j0574_001.yaml, hash: 'sha256:221885df3f2f7fae52e7e94aa4c4f393123ec37aef1ba972c1d2e11e31654de1'}
+  - {seq: 1, filename: KR6j0574_001.yaml, hash: 'sha256:5869534eb05d3f54a4e436a9bf60c9152c838d0c31f25d7da064716b65315d46'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0574_001.markers.yaml, hash: 'sha256:96b10be5c5e1bd872309d33927e10a93f85a77240a442aef517025681ca5b3fd'}
+  - {seq: 0, role: markers, filename: assets/KR6j0574_000.markers.yaml, hash: 'sha256:e9d0cf5e6c0a13728b0d0a8a7b14d56575fbe350ce8eda1ea79939336228fcb5'}
+  - {seq: 1, role: markers, filename: assets/KR6j0574_001.markers.yaml, hash: 'sha256:0df3e3f619ccadc3a44c2bc32b5c0a52fa47484b7870e61b17cac3c94fd3aa63'}
 table_of_contents:
 - ref:
     seq: 1
@@ -42,7 +43,4 @@ table_of_contents:
   label: 金剛上味陀羅尼經
   type: juan
   level: 1
-hash: sha256:bfbc18dfcc09867ed5a8ad12c8648e997eda00914b72f196b42394404f9503a1
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:737b358df020d30afd4668d783c80966fd021a3c8df949ad1b33182903bbbd97
