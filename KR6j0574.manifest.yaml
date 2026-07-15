@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0574/v1
 canonical_location: https://kanripo.org/bkk/KR6j0574/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 金剛上味陀羅尼經
   identifiers:
@@ -28,10 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0574_000.yaml, hash: 'sha256:56a782280a45b21768f62fda2b86fa445d90a6d45c034a3578c62a681c4ca0c5'}
-  - {seq: 1, filename: KR6j0574_001.yaml, hash: 'sha256:5869534eb05d3f54a4e436a9bf60c9152c838d0c31f25d7da064716b65315d46'}
+  - {seq: 1, filename: KR6j0574_001.yaml, hash: 'sha256:8b87d1ef6e8f9c0054291bd12c7ecde12b5b5c6213e450234a6cabd3a0f1caf8'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0574_000.markers.yaml, hash: 'sha256:e9d0cf5e6c0a13728b0d0a8a7b14d56575fbe350ce8eda1ea79939336228fcb5'}
-  - {seq: 1, role: markers, filename: assets/KR6j0574_001.markers.yaml, hash: 'sha256:0df3e3f619ccadc3a44c2bc32b5c0a52fa47484b7870e61b17cac3c94fd3aa63'}
+  - {seq: 1, role: markers, filename: assets/KR6j0574_001.markers.yaml, hash: 'sha256:39eaefbea786b1471d4979f9df605bdcc61006594485c46fced9db7a8ba8421b'}
 table_of_contents:
 - ref:
     seq: 1
@@ -43,4 +43,7 @@ table_of_contents:
   label: 金剛上味陀羅尼經
   type: juan
   level: 1
-hash: sha256:737b358df020d30afd4668d783c80966fd021a3c8df949ad1b33182903bbbd97
+hash: sha256:b9832c702ed5de122b52c0ef312c718c51e5fcbb57a41ec6ec9e7db7e6647efa
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
